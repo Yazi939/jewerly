@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JEWERLY — бижутерия, которую хочется носить</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@100;200;300;400;600&family=Inter:wght@400&family=Playfair+Display+SC&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="stage">
+    <div class="frame">
+      <header class="hero" id="hero">
+        <img class="hero-texture" src="assets/img/hero-texture.png" alt="">
+        <div class="glow"><img src="assets/icons/glow.svg" alt=""></div>
+        <div class="shadow"><img src="assets/icons/shadow.svg" alt=""></div>
+        <div class="ring"><img src="assets/img/ring.png" alt="Кольцо с камнями"></div>
+
+        <div class="topbar">
+          <a class="logo sc" href="index.html">JEWERLY</a>
+          <nav class="nav" aria-label="Основная">
+            <a href="#hero">Главная</a>
+            <a href="#about">О нас</a>
+            <a href="#services">Услуги</a>
+            <a href="catalog.html">Товары</a>
+            <a href="#contacts">Контакты</a>
+          </nav>
+          <p class="langs"><button type="button" data-lang="en">en</button>   |   <button type="button" data-lang="ru" class="is-dim">ru</button></p>
+          <button class="menu-btn" type="button" aria-label="Меню"><img src="assets/icons/menu.svg" alt=""></button>
+        </div>
+
+        <h1 class="headline sc">
+          <span class="l1">Бижутерия</span>
+          <span class="l2">которую хочется</span>
+        </h1>
+        <p class="script-word">носить</p>
+
+        <div class="pills" role="tablist">
+          <a class="pill" href="catalog.html#earrings">Серьги</a>
+          <a class="pill is-on" href="catalog.html#rings">Кольца</a>
+          <a class="pill" href="catalog.html#bracelets">Браслеты</a>
+          <a class="pill" href="catalog.html#necklaces">Колье</a>
+        </div>
+        <p class="hint">Выберите категорию, чтобы<br>просмотреть товар.</p>
+        <p class="ring-label">| кольцо</p>
+
+        <div class="hero-copy">
+          <p>Серьги, колье, браслеты и кольца для каждого дня и для повода. Пастельные оттенки, аккуратная сборка, вещи, которые легко носить с 15 лет и дальше.</p>
+          <a class="btn-pill" href="catalog.html">К&nbsp;&nbsp;ассортименту<span class="circle"><img src="assets/icons/arrow-down.svg" alt=""></span></a>
+        </div>
+
+        <a class="scroll-hint" href="#about">Прокрутите колесо мыши<img src="assets/icons/scroll.svg" alt=""></a>
+      </header>
+
+      <section class="about" id="about">
+        <div class="about-row">
+          <h2 class="sc">Кто мы?</h2>
+          <p class="about-lead">Откройте для себя элегантность в каждом украшении. Легкий способ подчеркнуть ваш стиль и дополнить каждый день.</p>
+        </div>
+        <div class="about-meta">
+          <a class="chip chip-buy" href="#contacts">Где купить?</a>
+          <p class="cap cap-art">Искусство деталей</p>
+          <p class="cap cap-unique">Чтобы подчеркнуть вашу уникальность</p>
+        </div>
+        <img class="silk" src="assets/img/silk.jpg" alt="Украшения на шелке и камне">
+      </section>
+
+      <section class="services" id="services">
+        <img class="services-texture" src="assets/img/texture-catalog.png" alt="">
+        <div class="services-copy">
+          <p class="services-lead">То, что хочется выбрать вместе с украшением: подбор под образ, комплект в одном оттенке, упаковка и уход.</p>
+          <a class="chip chip-light" href="catalog.html">В&nbsp;&nbsp;каталог</a>
+          <div class="photo-card">
+            <p class="num">01</p>
+            <img src="assets/img/services.jpg" alt="Подбор украшений">
+            <p>Два-три украшения, которые идут вам, а не витрине.</p>
+          </div>
+        </div>
+        <div class="services-list">
+          <h2 class="services-head sc">Услуги</h2>
+          <div class="service-list">
+            <article class="service">
+              <img class="service-icon" src="assets/icons/arrow-back.svg" alt="">
+              <h3>Индивидуальный<br><span>подбор</span></h3>
+              <p class="desc">Стилист или консультант помогает выбрать бижутерию под тип лица, стиль одежды и повод.</p>
+              <p class="price">Цена: &nbsp;<b>от 2000 руб</b></p>
+            </article>
+            <article class="service">
+              <img class="service-icon" src="assets/icons/arrow-back.svg" alt="">
+              <h3>Сборка<br><span>комплекта</span></h3>
+              <p class="desc">Серьги, колье и кольцо в одном оттенке. Образ собран, и детали не спорят между собой.</p>
+              <p class="price">Цена: &nbsp;<b>от 2000 руб</b></p>
+            </article>
+            <article class="service">
+              <img class="service-icon" src="assets/icons/arrow-back.svg" alt="">
+              <h3>Подарочная<br><span>упаковка</span></h3>
+              <p class="desc">Коробка без цены на крышке и открытка. Текст для получателя можно прислать в сообщении.</p>
+              <p class="price">Цена: &nbsp;<b>от 2000 руб</b></p>
+            </article>
+            <article class="service">
+              <img class="service-icon" src="assets/icons/arrow-back.svg" alt="">
+              <h3>Подгонка<br><span>и уход</span></h3>
+              <p class="desc">Подскажем размер кольца и чем протирать камни, чтобы покрытие дольше оставалось ровным.</p>
+              <p class="price">Цена: &nbsp;<b>от 2000 руб</b></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="selection" id="catalog">
+        <img class="selection-texture" src="assets/img/texture-catalog.png" alt="">
+        <p class="kicker">(02)&nbsp;&nbsp;&nbsp;КАТАЛОГ</p>
+        <div class="selection-head">
+          <h2 class="serif">Выбор деталей</h2>
+          <a class="chip" href="catalog.html">Весь каталог</a>
+        </div>
+        <div class="showcase">
+          <article>
+            <img class="shot shot-neck" src="assets/img/necklace.png" alt="Колье Точка света">
+            <p class="meta-cat">01 / КОЛЬЕ</p>
+            <div class="meta-row">
+              <h3 class="serif">Точка света</h3>
+              <a class="arrow-link" href="catalog.html#necklaces" aria-label="Открыть колье"><img src="assets/icons/arrow-back.svg" alt=""></a>
+            </div>
+            <div class="rule"></div>
+            <p class="note">У нас очень большой ассортимент, на одну страницу не разместить</p>
+            <a class="btn-pill" href="catalog.html">К&nbsp;&nbsp;ассортименту<span class="circle"><img src="assets/icons/arrow-down.svg" alt=""></span></a>
+          </article>
+          <div class="stack">
+            <article>
+              <img class="shot shot-ear" src="assets/img/earrings.png" alt="Серьги Серёжка пьяный">
+              <p class="meta-cat">02 / СЕРЬГИ</p>
+              <div class="meta-row">
+                <h3 class="serif">Серёжка пьяный</h3>
+                <a class="arrow-link" href="catalog.html#earrings" aria-label="Открыть серьги"><img src="assets/icons/arrow-back.svg" alt=""></a>
+              </div>
+            </article>
+            <article>
+              <img class="shot shot-br" src="assets/img/bracelet.png" alt="Браслет Линия серебра">
+              <p class="meta-cat">03 / БРАСЛЕТ</p>
+              <div class="meta-row">
+                <h3 class="serif">Линия серебра</h3>
+                <a class="arrow-link" href="catalog.html#bracelets" aria-label="Открыть браслеты"><img src="assets/icons/arrow-back.svg" alt=""></a>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="selection-foot"></div>
+      </section>
+
+      <section class="contacts" id="contacts">
+        <div>
+          <h2 class="sc">Поможем<br>с выбором</h2>
+          <p class="wordmark sc">JEWERLY</p>
+        </div>
+        <form id="contact-form" novalidate>
+          <p class="form-title">Свяжитесь с нами</p>
+          <div class="fields">
+            <div class="field">
+              <label for="name">ВАШЕ ИМЯ*</label>
+              <input id="name" name="name" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="email">ВАШ EMAIL*</label>
+              <input id="email" name="email" type="email" required autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="phone">НОМЕР ТЕЛЕФОНА*</label>
+              <input id="phone" name="phone" required autocomplete="tel">
+            </div>
+            <div class="field">
+              <label for="messenger">TELEGRAM / WHATSAPP</label>
+              <input id="messenger" name="messenger">
+            </div>
+            <div class="field wide">
+              <label for="message">ВАШЕ СООБЩЕНИЕ</label>
+              <textarea id="message" name="message"></textarea>
+            </div>
+          </div>
+          <div class="form-foot">
+            <button class="send" type="submit">ОТПРАВИТЬ&nbsp;&nbsp;→</button>
+            <p class="sign">Украшения, которые<br>подчеркивают вас.<br>Каждый день.</p>
+          </div>
+          <p class="form-note" id="form-note">Спасибо. Мы свяжемся с вами.</p>
+        </form>
+      </section>
+    </div>
+  </div>
+
+  <div class="menu-layer" id="menu" hidden>
+    <button class="menu-close" type="button">ЗАКРЫТЬ</button>
+    <a href="#hero">Главная</a>
+    <a href="#about">О нас</a>
+    <a href="#services">Услуги</a>
+    <a href="catalog.html">Товары</a>
+    <a href="#contacts">Контакты</a>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

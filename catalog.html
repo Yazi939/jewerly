@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог — JEWERLY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@100;300;400;600&family=Inter:wght@400&family=Playfair+Display+SC&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="stage">
+    <div class="frame">
+      <header class="cat-head">
+        <div class="cat-bar">
+          <a class="logo sc" href="index.html">JEWERLY</a>
+          <nav class="cat-nav" aria-label="Основная">
+            <a href="index.html#hero">Главная</a>
+            <a href="index.html#about">О нас</a>
+            <a href="index.html#services">Услуги</a>
+            <a class="is-current" href="catalog.html">Каталог</a>
+            <a href="index.html#contacts">Контакты</a>
+          </nav>
+          <div class="cat-actions">
+            <button type="button" id="search-open">Поиск</button>
+            <button type="button" id="fav-btn">Избранное</button>
+            <button type="button" id="cart-btn">Корзина (<span id="cart-count">0</span>)</button>
+          </div>
+        </div>
+        <div class="cat-rule"></div>
+        <form class="search-pop" id="search-pop">
+          <input id="search-input" type="search" placeholder="Название украшения" aria-label="Поиск">
+        </form>
+      </header>
+
+      <section class="intro">
+        <p class="crumbs">Главная&nbsp;&nbsp;&nbsp;/&nbsp;&nbsp;&nbsp;Каталог</p>
+        <p class="section-no">(02)&nbsp;&nbsp;&nbsp;УКРАШЕНИЯ НА КАЖДЫЙ ДЕНЬ</p>
+        <div class="intro-row">
+          <div>
+            <h1 class="serif">Выбор деталей</h1>
+            <p class="count" id="count-label">14 украшений</p>
+          </div>
+          <p class="intro-text">Легкий способ подчеркнуть ваш стиль<br>и дополнить каждый день.</p>
+        </div>
+      </section>
+
+      <section class="filters">
+        <div class="filter-row">
+          <div class="cats" id="cats">
+            <button class="cat-btn is-on" type="button" data-cat="all">Все украшения</button>
+            <button class="cat-btn" type="button" data-cat="rings">Кольца</button>
+            <button class="cat-btn" type="button" data-cat="necklaces">Колье</button>
+            <button class="cat-btn" type="button" data-cat="earrings">Серьги</button>
+            <button class="cat-btn" type="button" data-cat="bracelets">Браслеты</button>
+          </div>
+          <button class="reset" type="button" id="reset">Сбросить фильтры</button>
+        </div>
+        <div class="filter-line"></div>
+        <div class="tools">
+          <div class="tool">
+            <button type="button" data-drop="type">Тип украшения&nbsp;&nbsp;+</button>
+            <div class="drop" id="drop-type">
+              <button type="button" data-type="all">Все</button>
+              <button type="button" data-type="rings">Кольца</button>
+              <button type="button" data-type="necklaces">Колье</button>
+              <button type="button" data-type="earrings">Серьги</button>
+              <button type="button" data-type="bracelets">Браслеты</button>
+            </div>
+          </div>
+          <div class="tool">
+            <button type="button" data-drop="material">Материал&nbsp;&nbsp;+</button>
+            <div class="drop" id="drop-material">
+              <button type="button" data-material="all">Все</button>
+              <button type="button" data-material="pearl">Жемчуг</button>
+              <button type="button" data-material="silver">Серебро</button>
+              <button type="button" data-material="crystal">Кристаллы</button>
+            </div>
+          </div>
+          <div class="tool">
+            <button type="button" data-drop="price">Цена&nbsp;&nbsp;+</button>
+            <div class="drop" id="drop-price">
+              <button type="button" data-price="all">Все</button>
+              <button type="button" data-price="2600">до 2 700 ₽</button>
+              <button type="button" data-price="3200">до 3 200 ₽</button>
+              <button type="button" data-price="3900">до 3 900 ₽</button>
+            </div>
+          </div>
+          <button type="button" id="stock">В наличии</button>
+          <button class="sort" type="button" id="sort">Сортировать: по популярности&nbsp;&nbsp;↓</button>
+        </div>
+      </section>
+
+      <div class="grid-wrap" id="grid"></div>
+      <p class="empty" id="empty">В этой подборке пока ничего нет.</p>
+
+      <div class="pager">
+        <p class="shown" id="shown">Показано 14 из 14</p>
+        <button class="more" type="button" id="more">Показать ещё украшения</button>
+        <div class="pages" id="pages">
+          <button type="button" class="is-on">01</button>
+          &nbsp;/&nbsp;
+          <button type="button">02</button>
+          &nbsp;/&nbsp;
+          <button type="button">03</button>
+          &nbsp;/&nbsp;
+          <button type="button" aria-label="Дальше">→</button>
+        </div>
+      </div>
+
+      <section class="help" id="help">
+        <div>
+          <p class="eyebrow">ЛИЧНЫЙ ПОДБОР</p>
+          <h2 class="serif">Найдем вашу деталь</h2>
+        </div>
+        <div class="help-copy">
+          <p>Два-три украшения, которые идут вам,<br>а не витрине. Поможем собрать ваш образ.</p>
+          <a class="help-btn" href="index.html#contacts">Индивидуальный подбор&nbsp;&nbsp;&nbsp;→</a>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-cols">
+          <div>
+            <p class="logo-lg sc">JEWERLY</p>
+            <p class="tag">Бижутерия, которую хочется носить.</p>
+          </div>
+          <div>
+            <h3>КАТАЛОГ</h3>
+            <ul>
+              <li><a href="#rings">Кольца</a></li>
+              <li><a href="#necklaces">Колье</a></li>
+              <li><a href="#earrings">Серьги</a></li>
+              <li><a href="#bracelets">Браслеты</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>ПОКУПАТЕЛЯМ</h3>
+            <ul>
+              <li><a href="index.html#services">Доставка и оплата</a></li>
+              <li><a href="index.html#services">Возврат</a></li>
+              <li><a href="index.html#services">Уход за украшениями</a></li>
+              <li><a href="index.html#contacts">Контакты</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>БУДЕМ НА СВЯЗИ</h3>
+            <ul>
+              <li><a href="https://t.me" target="_blank" rel="noreferrer">Telegram&nbsp;&nbsp;→</a></li>
+              <li><a href="https://vk.com" target="_blank" rel="noreferrer">ВКонтакте&nbsp;&nbsp;→</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-rule"></div>
+        <div class="legal">
+          <span>© JEWERLY 2026</span>
+          <a href="#help">Политика конфиденциальности</a>
+        </div>
+      </footer>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
