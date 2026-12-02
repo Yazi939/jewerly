@@ -4,17 +4,77 @@
 
   function fit() {
     if (!frame || !stage) return;
-    if (window.innerWidth >= 1440) {
-      frame.style.transform = "";
+    var base = 1440;
+    var heroDesign = 1003;
+    var cap = 2560;
+    var viewportW = document.documentElement.clientWidth;
+    var viewportH = window.innerHeight;
+    var scale = Math.min(viewportW, cap) / base;
+    frame.style.transformOrigin = "top center";
+
+    var hero = document.querySelector(".hero");
+    var heroFit = document.querySelector(".hero-fit");
+    if (hero && heroFit) {
+      var inner = 1;
+      var heroCss = heroDesign;
+      if (viewportW > base && heroDesign * scale > viewportH + 1) {
+        heroCss = viewportH / scale;
+        inner = heroCss / heroDesign;
+      }
+      hero.style.height = heroCss + "px";
+      heroFit.style.top = Math.max(0, (heroCss - heroDesign * inner) / 2) + "px";
+      heroFit.style.transform = Math.abs(inner - 1) < 0.004 ? "none" : "scale(" + inner + ")";
+      var pills = hero.querySelector(".pills");
+      var hint = hero.querySelector(".hint");
+      var copy = hero.querySelector(".hero-copy");
+      if (pills) pills.style.left = "";
+      if (hint) hint.style.left = "";
+      if (copy) copy.style.left = "";
+    }
+
+    if (Math.abs(scale - 1) < 0.004) {
+      frame.style.transform = "none";
       stage.style.height = "";
       return;
     }
-    const scale = window.innerWidth / 1440;
     frame.style.transform = "scale(" + scale + ")";
-    stage.style.height = frame.offsetHeight * scale + "px";
+    stage.style.height = Math.round(frame.offsetHeight * scale) + "px";
+    if (viewportW > base) alignToColumn();
+  }
+
+  // The right column below (the lead in «Кто мы?» and the services list)
+  // shares one vertical line. The text and button beside the ring start
+  // on that line, and the categories sit the same distance from the ring.
+  function alignToColumn() {
+    var hero = document.querySelector(".hero");
+    var heroFit = document.querySelector(".hero-fit");
+    var lead = document.querySelector(".about-lead");
+    if (!hero || !heroFit || !lead) return;
+    var fitRect = heroFit.getBoundingClientRect();
+    if (fitRect.width < 10) return;
+    var unit = fitRect.width / 1440;
+    var line = lead.getBoundingClientRect().left;
+    var list = document.querySelector(".services-list");
+    if (list) line = Math.min(line, list.getBoundingClientRect().left);
+    var copy = hero.querySelector(".hero-copy");
+    var pills = hero.querySelector(".pills");
+    var hint = hero.querySelector(".hint");
+    var ringImg = hero.querySelector(".ring img");
+    if (!copy || !pills || !ringImg) return;
+    copy.style.left = ((line - fitRect.left) / unit) + "px";
+    var ringBox = ringImg.getBoundingClientRect();
+    var copyBox = copy.getBoundingClientRect();
+    var gap = Math.max(24, copyBox.left - ringBox.right);
+    var pillsBox = pills.getBoundingClientRect();
+    var targetLeft = ringBox.left - gap - pillsBox.width;
+    var pillsLocal = (targetLeft - fitRect.left) / unit;
+    var shift = pillsLocal - 110;
+    pills.style.left = pillsLocal + "px";
+    if (hint) hint.style.left = (195 + shift) + "px";
   }
   window.addEventListener("resize", fit);
   window.addEventListener("load", fit);
+  fit();
 
   const menu = document.getElementById("menu");
   const menuBtn = document.querySelector(".menu-btn");

@@ -23,10 +23,11 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; overflow-x: hidden; }
 body {
   margin: 0;
-  background: #efe8e2;
+  overflow-x: hidden;
+  background: #f7f2ec;
   color: var(--ink);
   font-family: "Archivo", sans-serif;
   font-weight: 400;
@@ -42,6 +43,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; color: inheri
   margin: 0 auto;
   background: var(--cream);
   position: relative;
+  transform-origin: top center;
 }
 
 .sc {
@@ -58,6 +60,14 @@ button { cursor: pointer; background: none; border: 0; padding: 0; color: inheri
   overflow: hidden;
   background:
     radial-gradient(ellipse 78% 62% at 50% 48%, rgba(247, 242, 236, 0.55) 0%, rgba(235, 216, 211, 0.2) 42%, #ebd8d3 100%);
+}
+.hero-fit {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1440px;
+  height: 1003px;
+  transform-origin: top center;
 }
 .hero-texture {
   position: absolute;
@@ -118,9 +128,11 @@ button { cursor: pointer; background: none; border: 0; padding: 0; color: inheri
 .topbar {
   position: absolute;
   z-index: 5;
-  left: 70px;
+  left: 0;
   top: 18px;
-  width: 1302px;
+  width: 100%;
+  padding: 0 68px 0 70px;
+  box-sizing: border-box;
   display: flex;
   align-items: center;
 }
@@ -1041,7 +1053,3 @@ button { cursor: pointer; background: none; border: 0; padding: 0; color: inheri
 }
 .empty.is-on { display: block; }
 
-@media (max-width: 1439px) {
-  .stage { overflow: hidden; }
-  .frame { transform-origin: top left; }
-}
