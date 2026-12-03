@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Оплата — JEWERLY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@100;300;400;600&family=Inter:wght@400&family=Playfair+Display+SC&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="stage">
+    <div class="frame">
+      <header class="site-head">
+        <div class="topbar">
+          <a class="logo sc" href="index.html">JEWERLY</a>
+          <nav class="nav" aria-label="Основная">
+            <a href="index.html#hero">Главная</a>
+            <a href="index.html#about">О нас</a>
+            <a href="index.html#services">Услуги</a>
+            <a href="catalog.html">Товары</a>
+            <a href="index.html#contacts">Контакты</a>
+          </nav>
+          <p class="langs"><button type="button" data-lang="en">en</button>   |   <button type="button" data-lang="ru" class="is-dim">ru</button></p>
+          <button class="cart-icon" id="cart-btn" type="button" aria-label="Корзина"><img src="assets/icons/cart.svg" alt=""><span id="cart-count">0</span></button>
+        </div>
+      </header>
+
+      <section class="checkout">
+        <p class="crumbs">Каталог&nbsp;&nbsp;&nbsp;/&nbsp;&nbsp;&nbsp;Оплата</p>
+        <h1 class="serif">Оформление заказа</h1>
+        <div class="checkout-grid">
+          <form class="pay-form" id="pay-form">
+            <label>ИМЯ
+              <input id="buyer-name" name="name" required autocomplete="name">
+            </label>
+            <div class="pay-row">
+              <label>ТЕЛЕФОН
+                <input id="buyer-phone" name="phone" required autocomplete="tel">
+              </label>
+              <label>EMAIL
+                <input id="buyer-email" name="email" type="email" required autocomplete="email">
+              </label>
+            </div>
+            <label>АДРЕС ДОСТАВКИ
+              <input id="buyer-address" name="address" required autocomplete="street-address">
+            </label>
+            <label>НОМЕР КАРТЫ
+              <input id="card-number" inputmode="numeric" autocomplete="cc-number" placeholder="ACCT-000003" required>
+            </label>
+            <div class="pay-row">
+              <label>СРОК
+                <input id="card-expiry" inputmode="numeric" autocomplete="cc-exp" placeholder="ММ/ГГ" required>
+              </label>
+              <label>CVC
+                <input id="card-cvc" inputmode="numeric" autocomplete="cc-csc" maxlength="3" required>
+              </label>
+            </div>
+            <p class="pay-note">Номер карты и CVC проверяются только для оплаты и не сохраняются на сайте.</p>
+            <button class="pay-submit" type="submit">Оплатить</button>
+          </form>
+          <aside class="order-box">
+            <h2>Ваш заказ</h2>
+            <div id="order-lines"></div>
+          </aside>
+        </div>
+      </section>
+    </div>
+  </div>
+  <div class="menu-layer" id="menu" hidden>
+    <button class="menu-close" type="button">ЗАКРЫТЬ</button>
+    <a href="index.html#hero">Главная</a>
+    <a href="index.html#about">О нас</a>
+    <a href="index.html#services">Услуги</a>
+    <a href="catalog.html">Товары</a>
+    <a href="index.html#contacts">Контакты</a>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

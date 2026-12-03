@@ -12,23 +12,19 @@
 <body>
   <div class="stage">
     <div class="frame">
-      <header class="cat-head">
-        <div class="cat-bar">
+      <header class="site-head">
+        <div class="topbar">
           <a class="logo sc" href="index.html">JEWERLY</a>
-          <nav class="cat-nav" aria-label="Основная">
+          <nav class="nav" aria-label="Основная">
             <a href="index.html#hero">Главная</a>
             <a href="index.html#about">О нас</a>
             <a href="index.html#services">Услуги</a>
-            <a class="is-current" href="catalog.html">Каталог</a>
+            <a href="catalog.html">Товары</a>
             <a href="index.html#contacts">Контакты</a>
           </nav>
-          <div class="cat-actions">
-            <button type="button" id="search-open">Поиск</button>
-            <button type="button" id="fav-btn">Избранное</button>
-            <button type="button" id="cart-btn">Корзина (<span id="cart-count">0</span>)</button>
-          </div>
+          <p class="langs"><button type="button" data-lang="en">en</button>   |   <button type="button" data-lang="ru" class="is-dim">ru</button></p>
+          <button class="cart-icon" id="cart-btn" type="button" aria-label="Корзина"><img src="assets/icons/cart.svg" alt=""><span id="cart-count">0</span></button>
         </div>
-        <div class="cat-rule"></div>
         <form class="search-pop" id="search-pop">
           <input id="search-input" type="search" placeholder="Название украшения" aria-label="Поиск">
         </form>
@@ -161,6 +157,18 @@
     </div>
   </div>
   <div class="toast" id="toast"></div>
+  <div class="menu-layer" id="menu" hidden>
+    <button class="menu-close" type="button">ЗАКРЫТЬ</button>
+    <div class="menu-tools">
+      <button type="button" id="search-open">Поиск</button>
+      <button type="button" id="fav-btn">Избранное</button>
+    </div>
+    <a href="index.html#hero">Главная</a>
+    <a href="index.html#about">О нас</a>
+    <a href="index.html#services">Услуги</a>
+    <a href="catalog.html">Товары</a>
+    <a href="index.html#contacts">Контакты</a>
+  </div>
   <script src="js/main.js"></script>
 </body>
 </html>
